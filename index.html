@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Explainable AI, 2016–2026: tutorial PDF and interactive literature map.">
+  <title>Explainable AI, 2016–2026 · Tutorial and Literature Map</title>
+  <style>
+    :root { color-scheme: light; font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; }
+    * { box-sizing: border-box; }
+    body { margin: 0; background: #f3f7f8; color: #18323d; }
+    header { background: #103b48; color: #fff; padding: 3.5rem max(1.25rem, calc((100vw - 72rem) / 2)); }
+    h1 { margin: 0 0 .75rem; max-width: 48rem; font-size: clamp(2rem, 4vw, 3.25rem); line-height: 1.12; }
+    header p { margin: .4rem 0; color: #d7e7ea; }
+    main { max-width: 72rem; margin: 0 auto; padding: 2rem 1.25rem 3rem; }
+    .actions { display: flex; flex-wrap: wrap; gap: .75rem; margin: 1.5rem 0 2rem; }
+    .button { display: inline-block; padding: .75rem 1rem; border-radius: .5rem; background: #087c80; color: #fff; font-weight: 650; text-decoration: none; }
+    .button.secondary { background: #fff; color: #075e63; border: 1px solid #88b6bb; }
+    .button:hover, .button:focus-visible { outline: 3px solid #e4b44b; outline-offset: 2px; }
+    .card { background: #fff; border: 1px solid #d8e5e8; border-radius: .75rem; padding: 1.25rem; box-shadow: 0 6px 24px #1639420d; }
+    h2 { margin: 0 0 .4rem; font-size: 1.35rem; }
+    .note { margin: 0 0 1rem; color: #526a72; }
+    iframe { width: 100%; height: min(75vh, 60rem); min-height: 34rem; border: 1px solid #cadbdf; border-radius: .35rem; background: #fff; }
+    footer { max-width: 72rem; margin: 0 auto; padding: 0 1.25rem 2rem; color: #526a72; }
+    footer a { color: #075e63; }
+    @media (max-width: 40rem) { header { padding-top: 2.5rem; padding-bottom: 2.5rem; } iframe { min-height: 28rem; } }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Explainable AI, 2016–2026</h1>
+    <p>A Tutorial and Research Outlook</p>
+    <p>Yiwei Shi and Weiru Liu · University of Bristol</p>
+  </header>
+  <main>
+    <nav class="actions" aria-label="Project materials">
+      <a class="button" href="./XAI_Tutorial_2016_2026.pdf">Open tutorial PDF</a>
+      <a class="button secondary" href="./web/XAI_2016-2026_分类矩阵.html">Explore interactive literature map</a>
+      <a class="button secondary" href="./web/XAI_2016-2026.html">Browse paper catalogue</a>
+      <a class="button secondary" href="./web/XAI_2016-2026_逐篇分类.csv" download>Download classification CSV</a>
+    </nav>
+    <section class="card" aria-labelledby="pdf-title">
+      <h2 id="pdf-title">Tutorial PDF</h2>
+      <p class="note">The PDF appears below in browsers with a built-in viewer. Use the button above to open it directly.</p>
+      <iframe src="./XAI_Tutorial_2016_2026.pdf#view=FitH" title="Explainable AI tutorial PDF"></iframe>
+    </section>
+  </main>
+  <footer>Project files: <a href="https://github.com/yiweishi-cn/XAI-10years">GitHub repository</a></footer>
+</body>
+</html>
