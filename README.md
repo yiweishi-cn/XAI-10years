@@ -15,13 +15,17 @@ A tutorial and interactive literature map for people getting started with explai
 
 The matrix and catalogue each have **English and Chinese interfaces**. Use the language switch at the top of either page. English is the default; paper titles and abstracts remain in their original English in both versions. Direct links: [中文分类矩阵](https://yiweishi-cn.github.io/XAI-10years/web/XAI_2016-2026_classification_matrix_zh.html) · [中文论文目录](https://yiweishi-cn.github.io/XAI-10years/web/XAI_2016-2026_zh.html).
 
-## Coverage and interpretation
+## Reading the matrix
+
+**Columns are XAI methods; rows are application domains.** There are 14 specific method categories plus two broad groups, and 16 domains plus a general-domain row. A paper appears in one primary cell; its entry may also list other relevant categories.
+
+For example, **CV × input and feature attribution** contains 107 papers. They are 13.1% of the 815 CV papers in this collection. Switch between counts and within-domain percentages, then select a cell to read its papers, abstracts, source links, and classification evidence. Filters recalculate the matrix and the paper list together.
+
+## Coverage and data notes
 
 The catalogue contains **7,342 publication records** representing **7,339 unique titles**. It covers ICML, NeurIPS, ICLR, AAAI, and IJCAI from 2016–2026, the World Conference on Explainable Artificial Intelligence (xAI) from 2023–2026, and the IJCAI Workshop on Explainable Artificial Intelligence (WXAI) from 2017–2020. Both papers centered on XAI and broader related work are included; the website lets you filter these scopes.
 
-The matrix assigns each unique title one primary method category and one primary domain. Its columns comprise 14 specific XAI directions plus two broad groups; its rows comprise 16 domains plus a general or unclear-domain group. The matrix also shows category explanations, examples, related labels, and papers suggested for review.
-
-Classification uses rules applied to titles and abstracts and can be wrong or incomplete. A paper may span several methods or domains even though the matrix gives it one primary cell. Counts describe this collected set, not the prevalence of work across the entire XAI field. For scholarly citations and detailed claims, check the original papers linked in the catalogue.
+The catalogue retains separate publication records when the same title appears more than once; the matrix counts each unique title once. Classification uses rules applied to titles and abstracts, so some labels may be wrong or incomplete. **Review suggested** flags uncertain assignments for checking; it is not a probability of correctness. Counts describe this collection, not the prevalence of work across the entire XAI field. For scholarly citations and detailed claims, check the original papers linked in the catalogue.
 
 ## Feedback
 
